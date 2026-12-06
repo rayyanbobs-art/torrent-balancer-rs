@@ -1,0 +1,9 @@
+[package]
+name = "torrent_balancer"
+version = "0.2.0"
+edition = "2021"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
